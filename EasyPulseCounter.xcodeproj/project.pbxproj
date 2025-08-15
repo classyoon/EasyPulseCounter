@@ -29,9 +29,22 @@
 		CA86159E2E4FDD4A0082B407 /* EasyPulseCounterUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EasyPulseCounterUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		CA8615B42E4FE1280082B407 /* Exceptions for "EasyPulseCounter" folder in "EasyPulseCounterTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				swift_medical_app.swift,
+			);
+			target = CA8615932E4FDD4A0082B407 /* EasyPulseCounterTests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		CA8615882E4FDD490082B407 /* EasyPulseCounter */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				CA8615B42E4FE1280082B407 /* Exceptions for "EasyPulseCounter" folder in "EasyPulseCounterTests" target */,
+			);
 			path = EasyPulseCounter;
 			sourceTree = "<group>";
 		};

@@ -7,18 +7,37 @@
 
 import SwiftUI
 
+// MARK: - Main App
 struct ContentView: View {
+    @StateObject private var measurementState = MeasurementState()
+    @StateObject private var historyManager = HistoryManager()
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView {
+            MeasurementView()
+                .tabItem {
+                    Image(systemName: "chart.line.uptrend.xyaxis")
+                    Text("Measure")
+                }
+                .environmentObject(measurementState)
+                .environmentObject(historyManager)
+            
+            ReferenceChartsView()
+                .tabItem {
+                    Image(systemName: "chart.bar.doc.horizontal")
+                    Text("Reference Charts")
+                }
+            
+            HistoryView()
+                .tabItem {
+                    Image(systemName: "clock.arrow.circlepath")
+                    Text("History")
+                }
+                .environmentObject(historyManager)
         }
-        .padding()
+        .accentColor(.blue)
     }
 }
-
 #Preview {
     ContentView()
 }
